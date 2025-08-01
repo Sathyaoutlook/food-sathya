@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Flavour Theory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300,400,500,600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5e6d3 0%, #e8d5c4 100%);
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .navbar {
+            background: transparent;
+            padding: 1rem 0;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .brand-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 16px;
+            font-weight: 700;
+            color: #333;
+            line-height: 1.2;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-icon {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #333;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-icon:hover {
+            color: #8bc34a;
+        }
+
+        .nav-icon i {
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .login-container {
+            max-width: 450px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .form-toggle {
+            display: inline-block;
+            background: #8bc34a;
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .form-toggle:hover {
+            background: #7cb342;
+            transform: translateY(-2px);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 0.5rem;
+            display: block;
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 0.75rem 1rem;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .form-control:focus {
+            border-color: #8bc34a;
+            box-shadow: 0 0 0 0.2rem rgba(139, 195, 74, 0.25);
+            background: white;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #d32f2f 0%, #c62828 100%);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin: 1rem 0;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #c62828 0%, #b71c1c 100%);
+            transform: translateY(-2px);
+        }
+
+        .form-links {
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+
+        .form-links a {
+            color: #333;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin: 0 0.5rem;
+        }
+
+        .form-links a:hover {
+            color: #8bc34a;
+            text-decoration: underline;
+        }
+
+        .form-links .separator {
+            color: #999;
+            margin: 0 0.5rem;
+        }
+
+        .terms-text {
+            font-size: 0.85rem;
+            color: #666;
+            text-align: center;
+            margin-top: 1rem;
+            line-height: 1.4;
+        }
+
+        .terms-text a {
+            color: #8bc34a;
+            text-decoration: none;
+        }
+
+        .terms-text a:hover {
+            text-decoration: underline;
+        }
+
+        .form-container {
+            display: none;
+        }
+
+        .form-container.active {
+            display: block;
+        }
+
+        .logged-in-banner {
+            background-color: #f8f9fa;
+            padding: 10px 0;
+            border-bottom: 1px solid #dee2e6;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-icons {
+                gap: 1rem;
+            }
+
+            .nav-icon {
+                font-size: 0.8rem;
+            }
+
+            .nav-icon i {
+                font-size: 1.2rem;
+            }
+
+            .login-card {
+                padding: 2rem 1.5rem;
+                margin: 1rem;
+            }
+
+            .brand-text {
+                font-size: 1.2rem;
+            }
+
+            .nav-img {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-icons {
+                gap: 0.5rem;
+            }
+
+            .nav-icon {
+                font-size: 0.7rem;
+            }
+
+            .login-card {
+                padding: 1.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    {% if username %}
+    <div class="logged-in-banner">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <span>Welcome, {{ username }}</span>
+                <a href="/logout" class="btn btn-sm btn-outline-danger">Logout</a>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <nav class="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="../static/images/nav-1.png" alt="Logo" height="100" class="nav-img">
+                <span class="brand-text">Flavour <br> Theory</span>
+            </a>
+            
+            <div class="nav-icons">
+                <a href="/" class="nav-icon">
+                    <i class="fas fa-home"></i>
+                    <span>HOME</span>
+                </a>
+                <a href="#" class="nav-icon active">
+                    <i class="fas fa-fingerprint"></i>
+                    <span>LOGIN</span>
+                </a>
+                <a href="javascript:void(0)" onclick="showSignup()" class="nav-icon">
+                    <i class="fas fa-user-plus"></i>
+                    <span>SIGN UP</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+
+    <div class="login-container">
+        <div class="login-card">
+            <div id="loginForm" class="form-container {% if not show_signup %}active{% endif %}">
+                <button class="form-toggle" onclick="showSignup()">LOGIN</button>
+                
+                <form id="loginFormElement" action="{{ url_for('login') }}" method="POST">
+                    <div class="form-group">
+                        <label class="form-label" for="loginEmail">E MAIL</label>
+                        <input type="email" class="form-control" id="loginEmail" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="loginPassword">PASSWORD</label>
+                        <input type="password" class="form-control" id="loginPassword" name="password" required>
+                    </div>
+                    
+                    {% if error and not show_signup %}
+                    <div class="alert alert-danger">{{ error }}</div>
+                    {% endif %}
+                    
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </form>
+                
+                <div class="form-links">
+                    <a href="javascript:void(0)" onclick="showSignup()">SIGN UP</a>
+                    <span class="separator">|</span>
+                    <a href="#" onclick="showForgotPassword()">FORGOT PASSWORD</a>
+                </div>
+                
+                <div class="terms-text">
+                    By Joining And Using Flavor Theory Academy Platform, You Agree To Our 
+                    <a href="#">Terms & Policies</a>
+                </div>
+            </div>
+
+            <div id="signupForm" class="form-container {% if show_signup %}active{% endif %}">
+                <button class="form-toggle" onclick="showLogin()">SIGNUP</button>
+                
+                <form id="signupFormElement" action="{{ url_for('signup') }}" method="POST">
+                    <div class="form-group">
+                        <label class="form-label" for="signupName">NAME</label>
+                        <input type="text" class="form-control" id="signupName" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="signupEmail">E MAIL</label>
+                        <input type="email" class="form-control" id="signupEmail" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="signupPassword">PASSWORD</label>
+                        <input type="password" class="form-control" id="signupPassword" name="password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="signupMobile">MOBILE NUMBER</label>
+                        <input type="tel" class="form-control" id="signupMobile" name="mobile" required>
+                    </div>
+                    
+                    {% if error and show_signup %}
+                    <div class="alert alert-danger">{{ error }}</div>
+                    {% endif %}
+                    
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </form>
+                
+                <div class="form-links">
+                    <a href="javascript:void(0)" onclick="showLogin()">LOGIN</a>
+                    <span class="separator">|</span>
+                    <a href="#" onclick="showForgotPassword()">FORGOT PASSWORD</a>
+                </div>
+                
+                <div class="terms-text">
+                    By Joining And Using Flavor Theory Academy Platform, You Agree To Our 
+                    <a href="#">Terms & Policies</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showLogin() {
+            document.getElementById('loginForm').classList.add('active');
+            document.getElementById('signupForm').classList.remove('active');
+            document.querySelectorAll('.nav-icon').forEach(icon => icon.classList.remove('active'));
+            document.querySelector('.nav-icon[href="#"]').classList.add('active');
+        }
+
+        function showSignup() {
+            document.getElementById('signupForm').classList.add('active');
+            document.getElementById('loginForm').classList.remove('active');
+            document.querySelectorAll('.nav-icon').forEach(icon => icon.classList.remove('active'));
+            document.querySelector('.nav-icon[onclick="showSignup()"]').classList.add('active');
+        }
+
+        function showForgotPassword() {
+            alert('Forgot Password functionality would be implemented here');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            {% if show_signup %}
+                showSignup();
+            {% endif %}
+        });
+    </script>
+    
+</body>
+</html>

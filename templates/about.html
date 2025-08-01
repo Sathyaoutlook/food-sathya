@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Course Card</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../static/css/about.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="cooking-section">
+                    <div class="row">
+                        <!-- Content Section -->
+                        <div class="col-12 col-md-5 mb-4 mb-md-0">
+                            <div class="content-section h-100 d-flex flex-column justify-content-center">
+                                <h2 class="main-title">
+                                    MORE POWER TO YOUR COOKING!<br>
+                                    THROUGH LEARNING
+                                </h2>
+                                <p class="description">
+                                    Discover A Better Way Of Cooking Amazing Dishes With Recipes Specially Curated By The Most Celebrated Face In The Indian Cuisine.
+                                </p>
+                                <div>
+                                    <a href="#" class="view-courses-btn">VIEW COURSES</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Image Section -->
+                        <div class="col-12 col-md-7">
+                            <div class="image-section h-100">
+                                <!-- Replace 'YOUR_IMAGE_PATH_HERE' with your actual image path -->
+                                <img src="../static/images/a1.jpg" alt="Cooking Course" class="cooking-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container my-5 py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 text-center">
+            <h2 class="display-4 fw-bold mb-5">ABOUT US</h2>
+            <div class="about-content">
+                <p class="lead mb-4 fw-bold">
+                    Welcome to Flavour Theory, your go-to place for delicious recipes, culinary inspiration, and a community of food lovers!
+                </p>
+                <p class="about-text">
+                    At Flavour Theory, we believe that cooking is more than just preparing food—it's about creativity, joy, and bringing people together. Whether you're a seasoned chef or just starting your culinary journey, our mission is to make cooking easy, fun, and accessible to everyone.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+<section class="story-section">
+        <div class="story-container">
+            <h2 class="story-title">OUR STORY</h2>
+            
+            <div class="story-content-wrapper">
+                <div class="story-overlay"></div>
+                
+                <div class="story-text-content">
+                    <p class="story-paragraph">
+                        Our journey began with a passion for food and the desire to share it with others. Flavour theory, a passionate home cook and food enthusiast, started the website to create a space where anyone, no matter their skill level, could discover new recipes, learn helpful cooking tips, and explore a world of flavors.
+                    </p>
+                    
+                    <p class="story-paragraph">
+                        Over the years, our team has grown, but our core values remain the same: to inspire home cooks everywhere to embrace the magic of the kitchen and make every meal a special occasion.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="offers-section">
+  <div class="container">
+    <h2 class="section-title">WHAT WE OFFER</h2>
+    <div class="offers-grid">
+      <div class="offer-card">
+        <div class="offer-icon">
+          <i class="fas fa-utensils"></i>
+        </div>
+        <h3 class="offer-title">Tasty Recipes</h3>
+        <p class="offer-description">
+          From quick weeknight dinners to indulgent desserts, our recipes cover every occasion and dietary preference. 
+          Each recipe is tested and designed to be easy to follow, so you can enjoy the process as much as the result!
+        </p>
+      </div>
+      
+      <div class="offer-card">
+        <div class="offer-icon">
+          <i class="fas fa-lightbulb"></i>
+        </div>
+        <h3 class="offer-title">Helpful Cooking Tips</h3>
+        <p class="offer-description">
+          Our step-by-step guides, cooking hacks, and ingredient substitutions will help you master new techniques 
+          and cook with confidence.
+        </p>
+      </div>
+      
+      <div class="offer-card">
+        <div class="offer-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <h3 class="offer-title">Community of Food Lovers</h3>
+        <p class="offer-description">
+          Join our vibrant community of home cooks, share your own recipes, leave reviews, and inspire others. 
+          We believe cooking is even more enjoyable when shared!
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="home-3 text-center">
+<img src="../static/images/cooking-h4.png" class="img-fluid rounded" alt="">
+</div>
+<h1 class="text-center mt-3">Our Values</h1>
+<div class="home-3 text-center mt-5">
+<img src="../static/images/a4.png" class="img-fluid rounded" alt="">
+</div>
+<h2 class="text-center mt-5 mb-4 fs-3 fw-bold">Homemakers to busy executives, budding chefs to food <br> entrepreneurs, grandparents to moms, health conscious people or foodies <br> - there's a course for all.</h2>
+      <div class="text-center">
+        <button class="btn btn-danger px-4 py-2 fw-bold">VIEW COURSES</button>
+      </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+{% endblock %}

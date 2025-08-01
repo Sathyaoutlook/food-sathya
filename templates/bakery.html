@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block content %}
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bakery Business Accelerator Program</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="../static/css/bakery.css"/>
+ 
+</head>
+<body>
+
+  <div class="heading">
+    <h1>BAKERY BUSINESS ACCELERATOR PROGRAM</h1>
+    <h2>Program Limited to 50 people Only!</h2>
+  </div>
+
+  <div class="program-card">
+    <div class="card-content">
+      <div class="card-body">
+        <div class="left-content">
+          <h3 class="hero-text">Launch & Grow Your Bakery Business in the next 60 Days with the Bakery Accelerator Program</h3>
+          <p class="sub-hero">Even If You Don’t Have Any Prior Experience In Baking!</p>
+
+          <ul class="features-list">
+            <li><i class="fas fa-calendar-alt"></i>Batch II Start Date – 31st July 2024</li>
+            <li><i class="fas fa-video"></i>10+ Hrs Of Pre-Recorded Video Content</li>
+            <li><i class="fas fa-utensils"></i>100+ Baking Recipes</li>
+            <li><i class="fas fa-broadcast-tower"></i>Exclusive Masterclasses</li>
+          </ul>
+
+          <div class="price-text">
+            <span>Program Fees:</span> <span>₹ 1 Lakh | INR </span>
+            <p> 36,000/-</p>
+          </div>
+
+          <a class="enroll-btn" href="{{ url_for('enroll') }}">ENROLL NOW</a>
+          <div class="bottom-banner">
+    We’re looking for Action Takers. Program open for 50 participants only!
+  </div>
+        </div>
+        <div class="right-content">
+          <div class="chef-image">
+            <img src="../static/images/bb2.jpg" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  
+
+  <div class="badge-bar">
+    <div class="proof-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" />
+      <div class="proof-text">
+        <div class="bold">20M</div>
+        <div>Followers</div>
+      </div>
+    </div>
+    <div class="proof-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/2809/2809230.png" />
+      <div class="proof-text">
+        <div class="bold">Author</div>
+        <div>50+ books</div>
+      </div>
+    </div>
+    <div class="proof-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/3176/3176361.png" />
+      <div class="proof-text">
+        <div class="bold">30 Yrs+</div>
+        <div>culinary Expertise</div>
+      </div>
+    </div>
+  </div>
+   <div class="feature-box mt-3">
+    <div class="feature-item">
+      <i class="fas fa-align-left"></i>
+      <p>1 Year Access to Exclusive Recipe Videos, Not Available on YouTube</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-undo-alt"></i>
+      <p>More than 140 Downloadable Signature Recipes from the MasterChef</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-utensils"></i>
+      <p>Learn How to Cook Dishes from Basic to Advanced Recipes</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-list-ul"></i>
+      <p>Watch Video Unlimited Times and Download Recipes PDFs</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-tablet-alt"></i>
+      <p>Learn from Anywhere with Any Device - Mobile, Desktop, or Laptop</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-list-check"></i>
+      <p>Course Completion Certificate</p>
+    </div>
+  </div>
+
+  <div class="subtitle">
+    Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.
+  </div>
+<div class="text-center">
+  <button class="view-button">VIEW COURSES</button>
+</div>
+</body>
+</html>
+{% endblock content %}

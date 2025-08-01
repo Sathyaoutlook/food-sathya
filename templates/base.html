@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Flask App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="../static/images/nav-1.png" alt="Logo" height="100" class="nav-img">
+                <span class="brand-text">Flavour <br> Theory</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                         <a class="nav-link" href="{{ url_for('home') }}">Home</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                       <a class="nav-link" href="{{ url_for('about') }}">About</a>
+                    </li>
+                    <li class="nav-item dropdown ms-lg-3">
+                        <a class="nav-link dropdown-toggle" href="#" id="programsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">PROGRAMS</a>
+                        <ul class="dropdown-menu" aria-labelledby="programsDropdown">
+                            <li><a class="dropdown-item" href="{{ url_for('bakery') }}">Bakery Business</a></li>
+                            <li><a class="dropdown-item" href="#">Accelerator Program</a></li>
+                            <br>
+                             <li><a class="dropdown-item" href="{{ url_for('cloud') }}">cloud kitchen</a></li>
+                              <li><a class="dropdown-item" href="#">Accelerator </a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown ms-lg-3">
+                        <a class="nav-link dropdown-toggle" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">COURSES</a>
+                        <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+                            <li><a class="dropdown-item" href="#">Course 1</a></li>
+                            <li><a class="dropdown-item" href="#">Course 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('contact') }}">CONTACT</a>
+                    </li>
+                </ul>
+                <div class="d-flex login-btn">
+                    {% if username %}
+                        <span class="nav-link me-3">{{ username }}</span>
+                        <a class="btn login" href="{{ url_for('logout') }}">LOGOUT</a>
+                    {% else %}
+                        <a class="btn login" href="{{ url_for('login') }}">LOGIN</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+</header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+     <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-logo">
+                        <img src="../static/images/nav-1.png" alt="Flavour Theory Logo">
+                        <span class="footer-brand-text">Flavour <br> Theory</span>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>HOME</h5>
+                    <ul>
+                        <li><a href="#">ABOUT US</a></li>
+                        <li><a href="#">PROGRAMS</a></li>
+                        <li><a href="#">COURSES</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>COURSES</h5>
+                    <ul>
+                        <li><a href="#">THE GOOD GUT PROGRAM</a></li>
+                        <li><a href="#">FOOD LOOK GOOD</a></li>
+                        <li><a href="#">STRAT YOUR BUSINESS FROM HOME-NON VEG& VEG</a></li>
+                        <li><a href="#">STRAT YOUR FOOD BUSINESS FROM HOME-VEG ONLY</a></li>
+                        <li><a href="#">IMMUNITY BOOSTER RECIPES</a></li>
+                        <li><a href="#">INDIA'S FAVOURITES: RESTAURANTS AND HOME STYLE DISHES</a></li>
+                        <li><a href="#">VEGETARIAN'S DELIGHT</a></li>
+                        <li><a href="#">GARNISHING & PLATING</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>CONTACT</h5>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt mt-1"></i>
+                            <div>
+                                FLOVERTHEORY ACADAMY<br>
+                                1234,OILVE STREET,<br>
+                                CHENNA-021
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope mt-1"></i>
+                            <div>Info@Flovertheoryacadamy.In</div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone mt-1"></i>
+                            <div>044-987 6785 5677</div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <h5>FOLLOW US</h5>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-google"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Flavour Theory Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+AMvyTG2EeRf3v0qDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+    
+    {% block scripts %}{% endblock %}
+
+
+</body>
+</html>

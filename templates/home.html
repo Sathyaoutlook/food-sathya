@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/css/home.css">
+    <title>Document</title>
+</head>
+<body>
+     <div class="container-fluid">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                        <img src="../static/images/cooking-h1.jpg" alt="Master Chef Cooking" class="hero-image">
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <div class="hero-content-card">
+                            <div class="hero-content">
+                                <h2>Take Your Cooking Skills To The Next Level With Master Chefs</h2>
+                                <p>CULINARY TIPS AND TRICKS STRAIGHT FROM THE EXPERT.ON HOW TO COOK SCRUMPTIOUS INSTAGRAM READY LIP SMACKING DISHES THAT ARE CLEAN,HEALTHY AND ENERGIZING.</p>
+                                <a href="#" class="view-courses-btn">View Courses</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Courses Section -->
+        <section class="featured-section">
+            <div class="container">
+                <h2 class="section-title">Featured Courses</h2>
+                <div class="row">
+                    <!-- Course 1: The Good Gut Program -->
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="course-card">
+                            <img src="../static/images/cooking-h2.png" alt="The Good Gut Program" class="course-bg">
+                            <div class="course-content">
+                                <h3 class="course-title">The Good Gut Program</h3>
+                                <p class="course-description">In Just 4 Weeks, Say Goodbye To Bloating, Constipation, Inflammation & Acidity. Plus Gain More Energy & Boost Immunity</p>
+                                <div class="price-section">
+                                    <div class="offer-badge">Get 70% OFF</div>
+                                    <div class="price-info">
+                                        <span class="original-price">₹ 4999</span>
+                                        <span class="current-price">₹ 1499</span>
+                                    </div>
+                                </div>
+                                <button class="learn-more-btn">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 2: Look Good Course -->
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="course-card">
+                            <img src="../static/images/cooking-h2.png" alt="Look Good Course" class="course-bg">
+                            <div class="course-content">
+                                <h3 class="course-title">Look Good Course</h3>
+                                <p class="course-description">In Just 30 Days, Discover Time Tested & Science Backed Insights, Remedies And Recipes</p>
+                                <div class="price-section">
+                                    <div class="offer-badge">New Launch Offer | Get 68% OFF</div>
+                                    <div class="price-info">
+                                        <span class="original-price">₹ 42,895</span>
+                                        <span class="current-price">₹ 4,899</span>
+                                    </div>
+                                </div>
+                                <button class="learn-more-btn">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 3: Start Your Food Business From Home -->
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="course-card">
+                            <img src="../static/images/cooking-h2.png" alt="Start Your Food Business From Home" class="course-bg">
+                            <div class="course-content">
+                                <h3 class="course-title">Start Your Food Business From Home</h3>
+                                <p class="course-description">Learn How To Start Your Food Business From Home, And Run A Successful Home-Based Food Business</p>
+                                <div class="price-section">
+                                    <div class="offer-badge">New Launch Offer | Get 70% OFF</div>
+                                    <div class="price-info">
+                                        <span class="original-price">₹ 4999</span>
+                                        <span class="current-price">₹ 1,499</span>
+                                    </div>
+                                </div>
+                                <button class="learn-more-btn">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="courses-main-wrapper">
+  <div class="courses-holder">
+    <h2 class="courses-heading">All Courses</h2>
+    <div class="courses-layout">
+      <!-- Course 1: Immunity Booster Recipes -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="Immunity Booster Recipes" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">Immunity Booster Recipes</h3>
+            <div class="course-summary">
+              <p>Live Well And Boost Your Immunity With Time-Tested Immunity Booster Recipes From The Expert In Indian Cuisine</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Limited Period Offer - Get 40% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 4000</span>
+              <span class="new-price">₹ 1,999</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 2: Garnishing & Plating Course -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="Garnishing & Plating Course" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">Garnishing & Plating Course</h3>
+            <div class="course-summary">
+              <p>Love Plating Your Dishes Like An Expert? Learn Garnishing From MasterChef Sanjay Kapoor To Excel In The Art Of Food Presentation!</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Limited Period Offer - Get 60% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 999</span>
+              <span class="new-price">₹ 399</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 3: Cooking Delicious Restaurant Style -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="Cooking Delicious Restaurant Style" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">Cooking Delicious Restaurant Style</h3>
+            <div class="course-summary">
+              <p>Cook Amazing Restaurant Style Dishes And Change Everyday Home Cooked Dishes Into Exceptional Dishes Your Family Will Love</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Get 90% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 5000</span>
+              <span class="new-price">₹ 1,999</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 4: Vegetarian's Delight -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="Vegetarian's Delight" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">Vegetarian's Delight</h3>
+            <div class="course-summary">
+              <p>Cook The Tastiest VEGETARIAN Dishes Using Everyday Ingredients For Your Loved Ones At Home. A True Delight For A Vegetarian!</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Get 37% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 4000</span>
+              <span class="new-price">₹ 2,499</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 5: Basic Cooking For Singles -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="Basic Cooking For Singles" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">Basic Cooking For Singles</h3>
+            <div class="course-summary">
+              <p>Impress Friends And Save Money By Making Amazing Food On Your Own Like The MasterChef From How To Use A Cooker</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Limited Period Offer - Get 67% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 5999</span>
+              <span class="new-price">₹ 1,999</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 6: India's Favourites Restaurant and Home Style Dishes -->
+      <div class="course-item">
+        <img src="../static/images/cooking-h3.png" alt="India's Favourites" class="course-image">
+        <div class="course-details">
+          <div>
+            <h3 class="course-name">India's Favourites: Restaurant and Home Style Dishes</h3>
+            <div class="course-summary">
+              <p>Impress Friends And Save Money By Making Amazing Food On Your Own Like The MasterChef From How To Use A Cooker</p>
+            </div>
+          </div>
+          <div class="course-footer">
+            <div class="discount-tag">Limited Period Offer - Get 67% OFF</div>
+            <div class="pricing">
+              <span class="old-price">₹ 5000</span>
+              <span class="new-price">₹ 1,999</span>
+            </div>
+            <button class="details-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="home-3 text-center">
+<img src="../static/images/cooking-h4.png" class="img-fluid " alt="">
+</div>
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10">
+      <h2 class="text-center mb-5 fw-bold">FAQ'S</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+              1.How do I find a recipe on your website?
+            </button>
+          </h3>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+              2.Can I save my favorite recipes?
+            </button>
+          </h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+              3.How do I submit my own recipes?
+            </button>
+          </h3>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+              4.Are the recipes suitable for beginners?
+            </button>
+          </h3>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+              5.How do I know if a recipe is vegan, gluten-free, or dairy-free?
+            </button>
+          </h3>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+             6.Can I print recipes from the website?
+            </button>
+          </h3>
+          <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+              7.Do you offer video tutorials?
+            </button>
+          </h3>
+          <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+              8.Can I share recipes with my friends and family?
+            </button>
+          </h3>
+          <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+              9.How can I contact you if I have questions or suggestions?
+            </button>
+          </h3>
+          <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+        <div class="accordion-item mb-3 border-0">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed bg-white text-dark fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+              10.Is there a mobile app for this website?
+            </button>
+          </h3>
+          <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"></div>
+        </div>
+      </div>
+      <h2 class="text-center mt-5 mb-4 fs-3 fw-bold">Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies - there's a course for all.</h2>
+      <div class="text-center">
+        <button class="btn btn-danger px-4 py-2 fw-bold">VIEW COURSES</button>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add click handlers for learn more buttons
+        document.querySelectorAll('.learn-more-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const courseTitle = this.closest('.course-content').querySelector('.course-title').textContent;
+                alert(`More information about: ${courseTitle}`);
+            });
+        });
+        
+        // Add click handler for view courses button
+        document.querySelector('.view-courses-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('.featured-section').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        });
+    </script>
+</body>
+</html>
+{% endblock %}
